@@ -1,0 +1,19 @@
+# Track only the files needed to install and run crawl_hound.
+# Tests, development docs, old aliases, outputs, and local credentials stay local.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/crawl_hound.py
+!/requirements.txt
+!/rules/
+
+# Keep the bundled data, provenance, and upstream license notices.
+/rules/*
+!/rules/gitleaks.toml
+!/rules/retirejs.json
+!/rules/rules-metadata.json
+!/rules/advisories-metadata.json
+!/rules/LICENSE.gitleaks
+!/rules/LICENSE.retirejs
+!/rules/NOTICE.retirejs
